@@ -25,11 +25,9 @@ Here are some ideas to get you started:
 
 ###
 
-<img src="D:\Christian Müller\Desktop\KI-generierte Bilder und Fotos\Studio Ghibli-Style Fotos\_ebf03aae-f023-4014-bca4-47b05c33ff1f.jfif" />
+<img src="D:\Christian Müller\Desktop\KI-generierte Bilder und Fotos\Studio Ghibli-Style Fotos\_ebf03aae-f023-4014-bca4-47b05c33ff1f.jfif" /img>
 
 ###
-
-### 💼 Technical Skills
 
 <img data-importer="snake" src="https://raw.githubusercontent.com/ChrisEmm90/ChrisEmm90/snake-output/snake.svg" alt="Snake animation" />
 
