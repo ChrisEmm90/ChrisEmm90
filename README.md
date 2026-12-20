@@ -29,6 +29,8 @@ Here are some ideas to get you started:
 
 ###
 
+### 💼 Technical Skills
+
 <img data-importer="snake" src="https://raw.githubusercontent.com/ChrisEmm90/ChrisEmm90/snake-output/snake.svg" alt="Snake animation" />
 
 ###
