@@ -25,7 +25,7 @@ Here are some ideas to get you started:
 
 ###
 
-<img src="images/_ebf03aae-f023-4014-bca4-47b05c33ff1f.jfif" />
+<img src="images/_ebf03aae-f023-4014-bca4-47b05c33ff1f.jfif" height="100" width="100" alt="Me at Santa Monica Pier" />
 
 ###
 ---
