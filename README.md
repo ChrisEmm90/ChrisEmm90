@@ -16,6 +16,9 @@ Here are some ideas to get you started:
 -->
 🌱 I’m currently learning HTML & CSS. 
 
+<img src="images/_ebf03aae-f023-4014-bca4-47b05c33ff1f.jfif" height="300" width="300" alt="Me at Santa Monica Pier" />
+
+###
 
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
@@ -25,9 +28,6 @@ Here are some ideas to get you started:
 
 ###
 
-<img src="images/_ebf03aae-f023-4014-bca4-47b05c33ff1f.jfif" height="100" width="100" alt="Me at Santa Monica Pier" />
-
-###
 ---
 <img data-importer="snake" src="https://raw.githubusercontent.com/ChrisEmm90/ChrisEmm90/snake-output/snake.svg" alt="Snake animation" />
 
